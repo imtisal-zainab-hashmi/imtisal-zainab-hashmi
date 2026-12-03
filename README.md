@@ -1,32 +1,62 @@
-## About:
- **Hi I'm Imtisal Zainab!!**
- 
-🎓 ICS student, currently learning Computer Science
+<p align="center">
+  <img src="./banner.svg" width="100%" alt="Imtisal Zainab — ICS Student exploring web dev, AI and app development"/>
+</p>
 
-💡 Exploring different areas of CS: web dev, AI, and app development
+<p align="center">
+  <img src="./about.svg" width="100%" alt="About me — ICS student learning Computer Science, exploring web dev, AI and app development, building projects along the way."/>
+</p>
 
-💡Building projects along the way
+<p align="center"><img src="./divider.svg" width="100%" alt=""/></p>
 
-#  Tech Stack:
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)  ![Railway](https://img.shields.io/badge/Railway-131415?style=for-the-badge&logo=railway&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![GNU Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![PythonAnywhere](https://img.shields.io/badge/PythonAnywhere_WSGI-1D8348?style=for-the-badge&logo=python&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
-![SMTP](https://img.shields.io/badge/Gmail_SMTP-EA4335?style=for-the-badge&logo=gmail&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask_Framework-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Jinja2](https://img.shields.io/badge/Jinja2-B41717?style=for-the-badge&logo=jinja&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Thunder Client](https://img.shields.io/badge/Thunder_Client-%234F46E5.svg?style=for-the-badge&logo=thunderclient&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+<h2 align="center">Under the Hood</h2>
 
+<p align="center">
+  <sub><b>ENGINE · LANGUAGES</b></sub><br>
+  <img src="https://img.shields.io/badge/Python-141A24?style=for-the-badge&logo=python&logoColor=4DA3FF" alt="Python"/> <img src="https://img.shields.io/badge/JavaScript-141A24?style=for-the-badge&logo=javascript&logoColor=4DA3FF" alt="JavaScript"/> <img src="https://img.shields.io/badge/TypeScript-141A24?style=for-the-badge&logo=typescript&logoColor=4DA3FF" alt="TypeScript"/> <img src="https://img.shields.io/badge/Dart-141A24?style=for-the-badge&logo=dart&logoColor=4DA3FF" alt="Dart"/> <img src="https://img.shields.io/badge/Java-141A24?style=for-the-badge&logo=openjdk&logoColor=4DA3FF" alt="Java"/> <img src="https://img.shields.io/badge/Kotlin-141A24?style=for-the-badge&logo=kotlin&logoColor=4DA3FF" alt="Kotlin"/> <img src="https://img.shields.io/badge/C-141A24?style=for-the-badge&logo=c&logoColor=4DA3FF" alt="C"/> <img src="https://img.shields.io/badge/C%2B%2B-141A24?style=for-the-badge&logo=cplusplus&logoColor=4DA3FF" alt="C++"/> <img src="https://img.shields.io/badge/SQL-141A24?style=for-the-badge&logo=sqlite&logoColor=4DA3FF" alt="SQL"/> <img src="https://img.shields.io/badge/Bash-141A24?style=for-the-badge&logo=gnubash&logoColor=4DA3FF" alt="Bash"/> <img src="https://img.shields.io/badge/HTML5-141A24?style=for-the-badge&logo=html5&logoColor=4DA3FF" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-141A24?style=for-the-badge&logo=css3&logoColor=4DA3FF" alt="CSS3"/>
+</p>
 
+<p align="center">
+  <sub><b>CHASSIS · FRAMEWORKS</b></sub><br>
+  <img src="https://img.shields.io/badge/Flutter-141A24?style=for-the-badge&logo=flutter&logoColor=4DA3FF" alt="Flutter"/> <img src="https://img.shields.io/badge/React-141A24?style=for-the-badge&logo=react&logoColor=4DA3FF" alt="React"/> <img src="https://img.shields.io/badge/Flask-141A24?style=for-the-badge&logo=flask&logoColor=4DA3FF" alt="Flask"/> <img src="https://img.shields.io/badge/Jinja2-141A24?style=for-the-badge&logo=jinja&logoColor=4DA3FF" alt="Jinja2"/> <img src="https://img.shields.io/badge/Node.js-141A24?style=for-the-badge&logo=nodedotjs&logoColor=4DA3FF" alt="Node.js"/> <img src="https://img.shields.io/badge/Tailwind%20CSS-141A24?style=for-the-badge&logo=tailwindcss&logoColor=4DA3FF" alt="Tailwind CSS"/>
+</p>
 
+<p align="center">
+  <sub><b>FUEL · BACKEND &amp; CLOUD</b></sub><br>
+  <img src="https://img.shields.io/badge/Firebase-141A24?style=for-the-badge&logo=firebase&logoColor=4DA3FF" alt="Firebase"/> <img src="https://img.shields.io/badge/OpenAI%20API-141A24?style=for-the-badge&logo=openai&logoColor=4DA3FF" alt="OpenAI API"/> <img src="https://img.shields.io/badge/Gmail%20SMTP-141A24?style=for-the-badge&logo=gmail&logoColor=4DA3FF" alt="Gmail SMTP"/> <img src="https://img.shields.io/badge/Vercel-141A24?style=for-the-badge&logo=vercel&logoColor=4DA3FF" alt="Vercel"/> <img src="https://img.shields.io/badge/Render-141A24?style=for-the-badge&logo=render&logoColor=4DA3FF" alt="Render"/> <img src="https://img.shields.io/badge/Railway-141A24?style=for-the-badge&logo=railway&logoColor=4DA3FF" alt="Railway"/> <img src="https://img.shields.io/badge/PythonAnywhere-141A24?style=for-the-badge&logo=python&logoColor=4DA3FF" alt="PythonAnywhere"/>
+</p>
 
+<p align="center">
+  <sub><b>TOOLBOX · TOOLS</b></sub><br>
+  <img src="https://img.shields.io/badge/Git-141A24?style=for-the-badge&logo=git&logoColor=4DA3FF" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-141A24?style=for-the-badge&logo=github&logoColor=4DA3FF" alt="GitHub"/> <img src="https://img.shields.io/badge/VS%20Code-141A24?style=for-the-badge&logo=visualstudiocode&logoColor=4DA3FF" alt="VS Code"/> <img src="https://img.shields.io/badge/Postman-141A24?style=for-the-badge&logo=postman&logoColor=4DA3FF" alt="Postman"/> <img src="https://img.shields.io/badge/Thunder%20Client-141A24?style=for-the-badge&logo=thunderclient&logoColor=4DA3FF" alt="Thunder Client"/> <img src="https://img.shields.io/badge/Windows%20Terminal-141A24?style=for-the-badge&logo=windowsterminal&logoColor=4DA3FF" alt="Windows Terminal"/> <img src="https://img.shields.io/badge/PowerShell-141A24?style=for-the-badge&logo=powershell&logoColor=4DA3FF" alt="PowerShell"/>
+</p>
 
+<p align="center">
+  <sub><b>PAINT SHOP · DESIGN</b></sub><br>
+  <img src="https://img.shields.io/badge/Figma-141A24?style=for-the-badge&logo=figma&logoColor=4DA3FF" alt="Figma"/> <img src="https://img.shields.io/badge/Canva-141A24?style=for-the-badge&logo=canva&logoColor=4DA3FF" alt="Canva"/> <img src="https://img.shields.io/badge/Blender-141A24?style=for-the-badge&logo=blender&logoColor=4DA3FF" alt="Blender"/>
+</p>
 
-# Certifications
+<p align="center"><img src="./divider.svg" width="100%" alt=""/></p>
 
-👉[View my certificates](https://github.com/imtisal-zainab-hashmi/imtisal-zainab-hashmi/blob/main/newcertificates.pdf)
+<h2 align="center">Trophy Cabinet</h2>
 
-## Socials:
- 🌐 Connect with me 
- 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/tisal.dev) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:imoiimo2010@gmail.com)
+<p align="center">Certificates I have earned along the way, all parked in one place.</p>
+
+<p align="center">
+  <a href="https://github.com/imtisal-zainab-hashmi/imtisal-zainab-hashmi/blob/main/newcertificates.pdf"><img src="https://img.shields.io/badge/View%20Certificates-141A24?style=for-the-badge&logo=googledocs&logoColor=4DA3FF" alt="View Certificates"/></a>
+</p>
+
+<p align="center"><img src="./divider.svg" width="100%" alt=""/></p>
+
+<h2 align="center">Pull Over &amp; Say Hi</h2>
+
+<p align="center">
+  <a href="https://instagram.com/tisal.dev"><img src="https://img.shields.io/badge/Instagram-141A24?style=for-the-badge&logo=instagram&logoColor=4DA3FF" alt="Instagram"/></a>
+  <a href="mailto:imoiimo2010@gmail.com"><img src="https://img.shields.io/badge/Email-141A24?style=for-the-badge&logo=gmail&logoColor=4DA3FF" alt="Email"/></a>
+  <a href="https://github.com/imtisal-zainab-hashmi"><img src="https://img.shields.io/badge/GitHub-141A24?style=for-the-badge&logo=github&logoColor=4DA3FF" alt="GitHub"/></a>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="./footer.svg" width="100%" alt="Thanks for stopping by — see you at the finish line"/>
+</p>
