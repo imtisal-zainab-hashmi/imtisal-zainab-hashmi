@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 140" width="1200" height="140">
+  <defs>
+    <pattern id="chk" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect width="24" height="24" fill="#0A0D12"/><rect width="12" height="12" fill="#2A3240"/><rect x="12" y="12" width="12" height="12" fill="#2A3240"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#05070B" stop-opacity="1"/><stop offset="0.3" stop-color="#05070B" stop-opacity="0"/>
+      <stop offset="0.7" stop-color="#05070B" stop-opacity="0"/><stop offset="1" stop-color="#05070B" stop-opacity="1"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="1200" height="140" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="140" fill="#05070B"/>
+    <rect y="0" width="1200" height="24" fill="url(#chk)"/>
+    <rect y="116" width="1200" height="24" fill="url(#chk)"/>
+    <rect width="1200" height="140" fill="url(#fade)"/>
+    <text x="600" y="72" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" fill="#F2F5FA" font-size="26" font-weight="800">Thanks for stopping by</text>
+    <text x="600" y="98" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" fill="#4DA3FF" font-size="13" font-weight="700" letter-spacing="5">SEE YOU AT THE FINISH LINE</text>
+  </g>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#090C12"/><stop offset="1" stop-color="#0D1626"/>
+    </linearGradient>
+    <linearGradient id="arc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B95A5"/><stop offset="1" stop-color="#2F80FF"/>
+    </linearGradient>
+    <style>
+      .t{font-family:'Segoe UI', 'Helvetica Neue', Arial, sans-serif}
+      .needle{transform-origin:980px 175px;animation:rev 3.5s ease-in-out infinite}
+      @keyframes rev{0%{transform:rotate(-120deg)}45%{transform:rotate(70deg)}55%{transform:rotate(62deg)}100%{transform:rotate(-120deg)}}
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="18" fill="url(#bg)" stroke="#1E2A3C"/>
+  <text x="60" y="66" class="t" fill="#4DA3FF" font-size="14" font-weight="700" letter-spacing="5">// DRIVER PROFILE</text>
+  <text x="60" y="106" class="t" fill="#F2F5FA" font-size="30" font-weight="800">About me</text>
+  <g class="t" font-size="19" fill="#C3CAD5">
+    <rect x="60" y="138" width="10" height="10" rx="2" fill="#2F80FF"/>
+    <text x="86" y="148">ICS student, currently learning Computer Science</text>
+    <rect x="60" y="178" width="10" height="10" rx="2" fill="#2F80FF"/>
+    <text x="86" y="188">Exploring every lane of CS: web dev, AI and app development</text>
+    <rect x="60" y="218" width="10" height="10" rx="2" fill="#2F80FF"/>
+    <text x="86" y="228">Building projects along the way, one lap at a time</text>
+  </g>
+  <text x="60" y="268" class="t" fill="#5C6676" font-size="14" letter-spacing="2">STATUS: ENGINE ON · ALWAYS LEARNING</text>
+  <!-- gauge -->
+  <g>
+    <circle cx="980" cy="175" r="105" fill="#06080C" stroke="#1E2A3C" stroke-width="2"/>
+    <path d="M889 227.5 A105 105 0 1 1 1071 227.5" fill="none" stroke="#1A2230" stroke-width="10" transform="translate(0 0) scale(1)" />
+    <path d="M905 218 A87 87 0 1 1 1055 218" fill="none" stroke="url(#arc)" stroke-width="8" stroke-linecap="round"/>
+    <g stroke="#8B95A5" stroke-width="2">
+      <line x1="917.6" y1="211.0" x2="926.3" y2="206.0"/>
+<line x1="908.4" y1="182.5" x2="913.4" y2="182.0"/>
+<line x1="911.5" y1="152.8" x2="921.0" y2="155.8"/>
+<line x1="926.5" y1="126.8" x2="930.2" y2="130.2"/>
+<line x1="950.7" y1="109.2" x2="954.8" y2="118.4"/>
+<line x1="980.0" y1="103.0" x2="980.0" y2="108.0"/>
+<line x1="1009.3" y1="109.2" x2="1005.2" y2="118.4"/>
+<line x1="1033.5" y1="126.8" x2="1029.8" y2="130.2"/>
+<line x1="1048.5" y1="152.8" x2="1039.0" y2="155.8"/>
+<line x1="1051.6" y1="182.5" x2="1046.6" y2="182.0"/>
+<line x1="1042.4" y1="211.0" x2="1033.7" y2="206.0"/>
+    </g>
+    <g class="needle"><path d="M977 175 L980 98 L983 175 Z" fill="#4DA3FF"/></g>
+    <circle cx="980" cy="175" r="9" fill="#2F80FF"/><circle cx="980" cy="175" r="4" fill="#05070B"/>
+    <text x="980" y="222" class="t" text-anchor="middle" fill="#F2F5FA" font-size="22" font-weight="800">CS</text>
+    <text x="980" y="242" class="t" text-anchor="middle" fill="#5C6676" font-size="11" letter-spacing="3">x1000 RPM</text>
+  </g>
+</svg>
