@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./banner(1).svg" width="100%" alt="Imtisal Zainab — ICS Student, Tech Coordinator, Founder of TechForge"/>
+  <img src="./banner%20(1).svg" width="100%" alt="Imtisal Zainab — ICS Student, Tech Coordinator, Founder of TechForge"/>
 </p>
 
 <p align="center">
-  <img src="./about(1).svg" width="100%" alt="About me — I mostly work on the backend: APIs, databases and the logic under the hood. Now building KexCode, a learning management system."/>
+  <img src="./about%20(1).svg" width="100%" alt="About me — I mostly work on the backend: APIs, databases and the logic under the hood. Now building KexCode, a learning management system."/>
 </p>
 
 <p align="center"><img src="./divider.svg" width="100%" alt=""/></p>
